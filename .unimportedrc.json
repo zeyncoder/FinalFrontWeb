@@ -1,0 +1,36 @@
+{
+  "ignoreUnresolved": [],
+  "ignoreUnused": [
+    "@fullcalendar/daygrid",
+    "@fullcalendar/interaction",
+    "@fullcalendar/list",
+    "@fullcalendar/react",
+    "@fullcalendar/timegrid",
+    "@react-jvectormap/core",
+    "@react-jvectormap/world",
+    "clsx",
+    "react-apexcharts",
+    "react-dnd",
+    "react-dnd-html5-backend",
+    "react-dropzone",
+    "react-router",
+    "tailwind-merge"
+  ],
+  "ignoreUnimported": [
+    "/Users/zeynal/Downloads/Web-demo-front--main 2/src/components/header/Header.tsx",
+    "/Users/zeynal/Downloads/Web-demo-front--main 2/src/components/header/NotificationDropdown.tsx",
+    "/Users/zeynal/Downloads/Web-demo-front--main 2/src/components/header/UserDropdown.tsx",
+    "/Users/zeynal/Downloads/Web-demo-front--main 2/src/components/tables/BasicTables/BasicTableOne.tsx",
+    "/Users/zeynal/Downloads/Web-demo-front--main 2/src/icons/index.ts",
+    "/Users/zeynal/Downloads/Web-demo-front--main 2/src/pages/AuthPages/AuthPageLayout.tsx",
+    "/Users/zeynal/Downloads/Web-demo-front--main 2/src/pages/AuthPages/SignIn.tsx",
+    "/Users/zeynal/Downloads/Web-demo-front--main 2/src/pages/AuthPages/SignUp.tsx",
+    "/Users/zeynal/Downloads/Web-demo-front--main 2/src/pages/Charts/BarChart.tsx",
+    "/Users/zeynal/Downloads/Web-demo-front--main 2/src/pages/Charts/LineChart.tsx",
+    "/Users/zeynal/Downloads/Web-demo-front--main 2/src/pages/Dashboard/Home.tsx",
+    "/Users/zeynal/Downloads/Web-demo-front--main 2/src/pages/Forms/FormElements.tsx",
+    "/Users/zeynal/Downloads/Web-demo-front--main 2/src/pages/OtherPage/NotFound.tsx",
+    "/Users/zeynal/Downloads/Web-demo-front--main 2/src/pages/Tables/BasicTables.tsx",
+    "/Users/zeynal/Downloads/Web-demo-front--main 2/src/pages/UserProfiles.tsx"
+  ]
+}
